@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="login_intro">Platform Manajemen dan Publikasi Event Kampus</string>
+    <string name="nama_aplikasi">Eventra</string>
+    <string name="logo_aplikasi">Logo Eventra</string>
+    <string name="login_button">Masuk dengan Google</string>
+    <string name="belum_punya_akun">Belum punya akun?</string>
+    <string name="daftar_akun_baru">Daftar Akun Baru</string>
+    <string name="register_intro">Gunakan akun Google kamu untuk mendaftar di Eventra</string>
+    <string name="register_button">Daftar dengan Google</string>
+    <string name="sudah_punya_akun">Sudah punya akun?</string>
+    <string name="masuk_di_sini">Masuk di sini</string>
+    <string name="lainnya">Opsi Lainnya</string>
+    <string name="logout">Keluar</string>
+    <string name="copyright">© 2026 Eventra. All rights reserved.</string>
+</resources>

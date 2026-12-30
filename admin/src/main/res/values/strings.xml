@@ -1,0 +1,199 @@
+<resources>
+    <!--login-->
+    <string name="app_name">Eventra - Admin</string>
+    <string name="profile">Profile</string>
+    <string name="informasi_akun">Informasi Akun</string>
+    <string name="logout_button">Keluar dari Akun</string>
+    <string name="copyright">© 2026 Eventra. All rights reserved.</string>
+    <string name="confirm_logout">Keluar dari Akun?</string>
+    <string name="confirm_logout_message">Kamu perlu masuk kembali untuk mengakses dashboard admin</string>
+    <string name="keluar">Keluar</string>
+    <string name="batal">Batal</string>
+    <string name="nama_lengkap">NAMA LENGKAP</string>
+    <string name="email">EMAIL</string>
+    <string name="profil">Profil</string>
+
+    <!-- Akses Admin -->
+    <string name="access_denied_title">Akses Ditolak</string>
+    <string name="access_denied_message">Akun ini tidak memiliki akses ke dashboard admin. Masuk menggunakan akun admin yang terdaftar.</string>
+    <string name="access_error_title">Gagal Memuat Akses</string>
+    <string name="access_error_message">Data akun tidak dapat dibaca. Periksa koneksi internet lalu coba lagi.</string>
+    <string name="access_error_retry">Coba Lagi</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="selamat_datang">Selamat datang di dashboard Admin!</string>
+    <string name="status_operasional_event">Status Operasional Event</string>
+    <string name="admin_label">ADMIN</string>
+
+    <!-- Bottom navigation -->
+    <string name="pengajuan">Pengajuan</string>
+    <string name="event">Event</string>
+
+    <!-- Event Kampus / Manajemen Event -->
+    <string name="event_management_title">Manajemen Event</string>
+    <string name="event_screen_header">Event Kampus</string>
+    <string name="event_search_hint">Cari nama event atau nama panitia...</string>
+    <string name="event_showing_count">Menampilkan %1$d event terpilih</string>
+    <string name="event_sort_nearest">Pelaksanaan Terdekat</string>
+    <string name="event_sort_newest">Terbaru</string>
+    <string name="event_panitia_label">Panitia: %1$s</string>
+    <string name="event_detail_button">Detail Event</string>
+
+    <!-- Umum -->
+    <string name="foto_profil_admin">Foto profil admin</string>
+    <string name="kosong">-</string>
+    <string name="greeting">Hello %1$s!</string>
+
+    <!-- Pengajuan Verifikasi -->
+    <string name="admin_kampus">ADMIN KAMPUS</string>
+    <string name="pengajuan_title">Pengajuan Verifikasi</string>
+    <string name="pengajuan_banner_label">ANTREAN KURASI KAMPUS</string>
+    <string name="pengajuan_banner_title">Verifikasi Pengajuan Event</string>
+    <string name="pengajuan_banner_summary">%1$d Menunggu Verifikasi • Total %2$d Riwayat Terdata</string>
+    <string name="pengajuan_search_hint">Cari event atau nama pengaju...</string>
+    <string name="pengajuan_filter">Filter pengajuan</string>
+    <string name="pengajuan_sort">Urutkan: Pengajuan Terbaru</string>
+    <string name="pengajuan_showing">Menampilkan %1$d dari %2$d</string>
+    <string name="pengajuan_status_all">Semua</string>
+    <string name="pengajuan_status_pending">Pending</string>
+    <string name="pengajuan_status_approved">Approved</string>
+    <string name="pengajuan_category_all">Semua Kategori</string>
+    <string name="pengajuan_category_seminar">Seminar</string>
+    <string name="pengajuan_category_workshop">Workshop</string>
+    <string name="pengajuan_category_competition">Kompetisi</string>
+    <string name="pengajuan_applicant_nim">%1$s (NIM %2$s)</string>
+    <string name="pengajuan_submitted">Diajukan %1$s</string>
+    <string name="pengajuan_review_deadline">Batas review: %1$s</string>
+    <string name="pengajuan_check">Periksa Pengajuan</string>
+    <string name="pengajuan_archive_title">Lihat Riwayat &amp; Arsip Keputusan</string>
+    <string name="pengajuan_archive_description">Akses rekapitulasi keputusan pengajuan semester ganjil dan unduh berita acara</string>
+    <string name="poster_label">POSTER</string>
+    <string name="poster_description">Poster event</string>
+
+    <!-- Detail Verifikasi Pengajuan -->
+    <string name="detail_title">Detail Verifikasi Pengajuan</string>
+    <string name="detail_back">Kembali</string>
+    <string name="detail_status">STATUS: %1$s</string>
+    <string name="detail_submitted_at">Diajukan %1$s</string>
+    <string name="detail_poster_section">Poster Final Resmi Acara</string>
+    <string name="detail_poster_title">Poster Final Resmi</string>
+    <string name="detail_poster_uploaded_by">Diupload oleh %1$s • %2$s • %3$s</string>
+    <string name="detail_poster_format">Format JPG &amp; RGB</string>
+    <string name="detail_poster_compliant">Compliant</string>
+    <string name="detail_poster_note">Poster ini akan otomatis tampil di katalog publik mahasiswa &amp; feed beranda segera setelah status disetujui.</string>
+    <string name="detail_poster_content_desc">Poster kegiatan</string>
+    <string name="detail_applicant_label">NAMA PENGAJU (MAHASISWA)</string>
+    <string name="detail_applicant_identity">%1$s • %2$s</string>
+    <string name="detail_schedule_label">Jadwal Acara</string>
+    <string name="detail_venue_label">Ruangan / Venue</string>
+    <string name="detail_venue_capacity">%1$s • Kapasitas %2$d Kursi Terverifikasi</string>
+    <string name="detail_map_content_desc">Peta lokasi venue</string>
+    <string name="detail_description_section">Deskripsi &amp; Ketentuan Peserta</string>
+    <string name="detail_description_heading">DESKRIPSI KEGIATAN</string>
+    <string name="detail_requirements_heading">PERSYARATAN WAJIB PESERTA</string>
+    <string name="detail_timeline_title">Linimasa Kegiatan (%1$d Tahap)</string>
+    <string name="detail_timeline_badge">Jadwal Resmi</string>
+    <string name="detail_proposal_section">Berkas Proposal</string>
+    <string name="detail_open_proposal">Buka / Unduh Proposal PDF</string>
+    <string name="detail_decision_label">PANEL KEPUTUSAN ADMIN</string>
+    <string name="detail_decision_title">Tindakan Verifikasi</string>
+    <string name="detail_approve">Setujui Pengajuan Event</string>
+    <string name="detail_reject">Tolak Pengajuan Ini</string>
+
+    <!-- Nama bulan untuk linimasa -->
+    <string name="bulan_januari">JANUARI</string>
+    <string name="bulan_februari">FEBRUARI</string>
+    <string name="bulan_maret">MARET</string>
+    <string name="bulan_april">APRIL</string>
+    <string name="bulan_mei">MEI</string>
+    <string name="bulan_juni">JUNI</string>
+    <string name="bulan_juli">JULI</string>
+    <string name="bulan_agustus">AGUSTUS</string>
+    <string name="bulan_september">SEPTEMBER</string>
+    <string name="bulan_oktober">OKTOBER</string>
+    <string name="bulan_november">NOVEMBER</string>
+    <string name="bulan_desember">DESEMBER</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_pending_title">Pengajuan Tertunda</string>
+    <string name="dashboard_pending_cta">Butuh Evaluasi Segera</string>
+    <string name="dashboard_see_all">Lihat Semua</string>
+    <string name="dashboard_stat_approved">Disetujui</string>
+    <string name="dashboard_stat_approved_caption">Tayang di feed</string>
+    <string name="dashboard_stat_ongoing">Berlangsung</string>
+    <string name="dashboard_stat_ongoing_caption">Hari ini</string>
+    <string name="dashboard_stat_finished">Selesai</string>
+    <string name="dashboard_stat_finished_caption">Role perlu diubah</string>
+    <string name="dashboard_distribution_label">Distribusi Akun Sivitas</string>
+    <string name="dashboard_students">Mahasiswa</string>
+    <string name="dashboard_active_committees">Panitia Aktif</string>
+    <string name="dashboard_quick_actions">Aksi Cepat Admin</string>
+    <string name="dashboard_action_verification">Verifikasi Pengajuan</string>
+    <string name="dashboard_action_users">Kelola Pengguna</string>
+    <string name="dashboard_new_badge">%1$d Baru</string>
+    <string name="dashboard_notice_title">Terdapat %1$d akun panitia yang waktu eventnya sudah selesai</string>
+    <string name="dashboard_notice_description">Event telah rampung. Pembaruan peran akun panitia menjadi status Mahasiswa biasa untuk menjaga integrasi data sistem.</string>
+    <string name="dashboard_notice_cta">Proses Pergantian Role</string>
+    <string name="dashboard_recent_title">Pengajuan Masuk Terbaru</string>
+    <string name="dashboard_recent_subtitle">Proposal kepanitiaan menunggu kurasi teknis</string>
+    <string name="dashboard_sort">Urutkan: Baru</string>
+    <string name="dashboard_proposal_complete">Proposal Lengkap</string>
+    <string name="dashboard_view">Lihat</string>
+    <string name="dashboard_open_all">Buka Semua Pengajuan (%1$d)</string>
+    <string name="dashboard_applicant">Pengaju: %1$s (%2$s)</string>
+
+    <!-- Pergantian Role Panitia -->
+    <string name="pergantian_role_title">Pergantian Role Panitia</string>
+    <string name="pergantian_role_subtitle">Manajemen akun kepanitiaan</string>
+    <string name="pergantian_regulation_title">Regulasi Kepanitiaan Tunggal</string>
+    <string name="pergantian_regulation_description">Sesuai regulasi sistem, setiap Panitia hanya memegang 1 event. Ketika event mencapai status DONE (Selesai), perubahan role kembali menjadi Mahasiswa dilakukan secara manual oleh Admin agar integritas data kepanitiaan terjaga.</string>
+    <string name="pergantian_filter_priority">Prioritas: Selesai</string>
+    <string name="pergantian_filter_active">Event Aktif</string>
+    <string name="pergantian_badge_panitia">PANITIA</string>
+    <string name="pergantian_status_done">DONE</string>
+    <string name="pergantian_status_active">AKTIF</string>
+    <string name="pergantian_nim">NIM %1$s – %2$s</string>
+    <string name="pergantian_event_done">%1$s (Selesai)</string>
+    <string name="pergantian_change_role">Ubah Menjadi Mahasiswa</string>
+
+    <!-- Data Pengajuan -->
+    <string name="pengajuan_status_rejected">Rejected</string>
+    <string name="pengajuan_category_sports">Olahraga</string>
+    <string name="pengajuan_category_academic">Akademik</string>
+    <string name="pengajuan_category_organization">Organisasi</string>
+    <string name="pengajuan_category_other">Lainnya</string>
+    <string name="pengajuan_empty_title">Belum Ada Pengajuan</string>
+    <string name="pengajuan_empty_message">Pengajuan event dari mahasiswa akan muncul di sini secara otomatis.</string>
+    <string name="pengajuan_search_empty">Tidak ada pengajuan yang cocok dengan pencarian atau filter.</string>
+    <string name="pengajuan_error_title">Gagal Memuat Pengajuan</string>
+    <string name="pengajuan_error_message">Data pengajuan tidak dapat dibaca. Periksa koneksi internet lalu coba lagi.</string>
+    <string name="pengajuan_retry">Coba Lagi</string>
+    <string name="time_just_now">Baru saja</string>
+    <string name="time_minutes_ago">%1$dm lalu</string>
+    <string name="time_hours_ago">%1$dj lalu</string>
+    <string name="time_days_ago">%1$dh lalu</string>
+
+    <!-- Aksi Verifikasi -->
+    <string name="detail_registration_label">Periode Pendaftaran</string>
+    <string name="detail_contact_label">Narahubung</string>
+    <string name="detail_contact_value">%1$s · %2$s</string>
+    <string name="detail_open_maps">Buka di Google Maps</string>
+    <string name="detail_reviewed_at">Diverifikasi %1$s</string>
+    <string name="detail_approved_result">Pengajuan ini disetujui pada %1$s.</string>
+    <string name="detail_rejected_result">Pengajuan ini ditolak pada %1$s.</string>
+    <string name="detail_rejection_reason">Alasan penolakan</string>
+    <string name="detail_approve_dialog_title">Setujui Pengajuan Ini?</string>
+    <string name="detail_approve_dialog_message">Event akan ditampilkan di dashboard aplikasi dan role pengaju otomatis berubah menjadi panitia.</string>
+    <string name="detail_approve_confirm">Setujui</string>
+    <string name="detail_reject_dialog_title">Tolak Pengajuan Ini?</string>
+    <string name="detail_reject_dialog_message">Pengaju akan menerima alasan penolakan. Role pengaju tidak berubah.</string>
+    <string name="detail_reject_reason_hint">Alasan penolakan</string>
+    <string name="detail_reject_confirm">Tolak Pengajuan</string>
+    <string name="detail_approve_success">Pengajuan disetujui. Role pengaju kini panitia.</string>
+    <string name="detail_reject_success">Pengajuan ditolak.</string>
+    <string name="detail_action_failed">Gagal memproses pengajuan.</string>
+    <string name="detail_open_link_failed">Tautan tidak dapat dibuka.</string>
+    <string name="detail_uploaded_by">Diupload oleh %1$s</string>
+    <string name="detail_proposal_file">Berkas PDF dari Google Drive</string>
+</resources>
